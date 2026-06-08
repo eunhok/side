@@ -1,0 +1,16 @@
+{
+  "id": "claude-code",
+  "version": "1.0.0",
+  "name": "Anthropic Claude Code CLI",
+  "description": "Installs @anthropic-ai/claude-code globally at a pinned npm version. Repo-local feature; not published to a registry.",
+  "options": {
+    "version": {
+      "type": "string",
+      "default": "latest",
+      "description": "npm dist-tag or exact version of @anthropic-ai/claude-code (e.g. \"2.0.30\")."
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}
